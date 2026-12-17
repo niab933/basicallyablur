@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mila Rae | Merchandise</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">MILA RAE</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="album.html">The Album</a>
+            <a href="about.html" class="active">Merch</a>
+        </nav>
+    </header>
+
+    <main class="merch-page">
+
+        
+
+        <section class="merch-heading">
+
+            <p class="section-label">
+                THE OFFICIAL STORE
+            </p>
+
+            <h1>Merchandise</h1>
+
+            <p>
+                Take a little piece of the music with you.
+            </p>
+
+        </section>
+
+
+    
+
+        <section class="merch-intro">
+
+            <h2>
+                The Basically a Blur Collection.
+            </h2>
+
+            <p>
+                Explore the official Mila Rae merchandise
+                collection, inspired by the music, visuals
+                and atmosphere of Basically a Blur.
+            </p>
+
+        </section>
+
+
+        
+
+        <section class="merch-grid">
+
+            <div class="merch-item">
+
+                <img src="images/merchhoodie.png"
+                     alt="Mila Rae gray album hoodie">
+
+                <div class="merch-info">
+                    <h3>Basically a Blur Hoodie</h3>
+
+                    <p>
+                        A comfortable hoodie featuring
+                        the album inspired text.
+                    </p>
+
+                    <p class="merch-price">$65.00 CAD</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="merch-item">
+
+                <img src="images/merchlong-sleve.png"
+                     alt="Mila Rae long sleeve t-shirt">
+
+                <div class="merch-info">
+                    <h3>Album Graphic Tee long sleeve</h3>
+
+                    <p>
+                        A classic graphic long sleeve t-shirt inspired
+                        by the Basically a Blur album artwork.
+                    </p>
+
+                    <p class="merch-price">$35.00 CAD</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="merch-item">
+
+                <img src="images/albumtote.png"
+                     alt="Mila Rae white tote bag">
+
+                <div class="merch-info">
+                    <h3>Basically a Blur Tote</h3>
+
+                    <p>
+                        An everyday tote featuring
+                        exclusive Mila Rae artwork.
+                    </p>
+
+                    <p class="merch-price">$25.00 CAD</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="merch-item">
+
+                <img src="images/albumposter.png"
+                     alt="Mila Rae Basically a Blur album poster">
+
+                <div class="merch-info">
+                    <h3>Album Poster</h3>
+
+                    <p>
+                        A printed poster featuring
+                        the Basically a Blur album artwork.
+                    </p>
+
+                    <p class="merch-price">$20.00 CAD</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
+
+        <section class="order-section" id="order">
+
+            <p class="section-label">
+                PLACE YOUR ORDER
+            </p>
+
+            <h2>Get your merch.</h2>
+
+            <p>
+                Fill out the form below to submit
+                your merchandise order.
+            </p>
+
+            <form class="order-form"
+                  action="#"
+                  method="post">
+
+                <div class="form-group">
+
+                    <label for="customer-name">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                           id="customer-name"
+                           name="customer-name"
+                           placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-email">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           id="customer-email"
+                           name="customer-email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="product">
+                        Select Merchandise
+                    </label>
+
+                    <select id="product"
+                            name="product"
+                            required>
+
+                        <option value="">Choose a product</option>
+
+                        <option value="hoodie">
+                            Basically a Blur Hoodie - $65
+                        </option>
+
+                        <option value="shirt">
+                            Album Graphic Tee long sleeve - $35
+                        </option>
+
+                        <option value="tote">
+                            Basically a Blur Tote - $25
+                        </option>
+
+                        <option value="poster">
+                            Album Poster - $20
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="quantity">
+                        Quantity
+                    </label>
+
+                    <input type="number"
+                           id="quantity"
+                           name="quantity"
+                           min="1"
+                           max="10"
+                           value="1"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="size">
+                        Clothing Size
+                    </label>
+
+                    <select id="size" name="size">
+
+                        <option value="">Select a size</option>
+                        <option value="small">Small</option>
+                        <option value="medium">Medium</option>
+                        <option value="large">Large</option>
+                        <option value="xlarge">X-Large</option>
+              
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Additional Information
+                    </label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="4"
+                              placeholder="Any additional order details?"></textarea>
+
+                </div>
+
+
+                <button type="submit" class="button">
+                    SUBMIT ORDER
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    
+<footer>
+    <p>MILA RAE © 2026</p>
+
+    <div class="footer-socials">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        <a href="https://open.spotify.com/" target="_blank">Spotify</a>
+        <a href="https://music.apple.com/" target="_blank">Apple Music</a>
+        <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+    </div>
+
+    <p>BASICALLY A BLUR</p>
+</footer>
+
+
+</body>
+</html>
